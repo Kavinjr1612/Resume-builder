@@ -497,7 +497,7 @@ const ResumeForm: React.FC<ResumeFormProps> = ({ data, onUpdateData, onBack, onP
                     value={data.personalInfo.name}
                     onChange={(e) => updatePersonalInfo('name', e.target.value)}
                     className="w-full p-2 sm:p-3 border border-slate-300 bg-white rounded-md focus:ring-2 focus:ring-blue-600 focus:border-blue-600 transition-colors shadow-sm text-sm sm:text-base"
-                    placeholder="Shreyansh Singh"
+                    placeholder="Arjun Kumar"
                   />
                 </div>
                 <div>
@@ -509,7 +509,7 @@ const ResumeForm: React.FC<ResumeFormProps> = ({ data, onUpdateData, onBack, onP
                     value={data.personalInfo.email}
                     onChange={(e) => updatePersonalInfo('email', e.target.value)}
                     className="w-full p-2 sm:p-3 border border-slate-300 bg-white rounded-md focus:ring-2 focus:ring-blue-600 focus:border-blue-600 transition-colors shadow-sm text-sm sm:text-base"
-                    placeholder="ShreyanshSingh@gmail.com"
+                    placeholder="arjunkumar@gmail.com"
                   />
                 </div>
                 <div>
@@ -521,7 +521,7 @@ const ResumeForm: React.FC<ResumeFormProps> = ({ data, onUpdateData, onBack, onP
                     value={data.personalInfo.phone}
                     onChange={(e) => updatePersonalInfo('phone', e.target.value)}
                     className="w-full p-2 sm:p-3 border border-slate-300 bg-white rounded-md focus:ring-2 focus:ring-blue-600 focus:border-blue-600 transition-colors shadow-sm text-sm sm:text-base"
-                    placeholder="+1 (555) 123-4567"
+                    placeholder="+91 98765 43210"
                   />
                 </div>
                 <div>
@@ -533,7 +533,7 @@ const ResumeForm: React.FC<ResumeFormProps> = ({ data, onUpdateData, onBack, onP
                     value={data.personalInfo.location}
                     onChange={(e) => updatePersonalInfo('location', e.target.value)}
                     className="w-full p-2 sm:p-3 border border-slate-300 bg-white rounded-md focus:ring-2 focus:ring-blue-600 focus:border-blue-600 transition-colors shadow-sm text-sm sm:text-base"
-                    placeholder="New York, NY"
+                    placeholder="Erode, Tamil Nadu"
                   />
                 </div>
                 <div>
@@ -545,7 +545,7 @@ const ResumeForm: React.FC<ResumeFormProps> = ({ data, onUpdateData, onBack, onP
                     value={data.personalInfo.linkedin}
                     onChange={(e) => updatePersonalInfo('linkedin', e.target.value)}
                     className="w-full p-2 sm:p-3 border border-slate-300 bg-white rounded-md focus:ring-2 focus:ring-blue-600 focus:border-blue-600 transition-colors shadow-sm text-sm sm:text-base"
-                    placeholder="https://linkedin.com/in/ShreyanshSingh"
+                    placeholder="https://linkedin.com/in/arjunkumar"
                   />
                 </div>
                 <div>
@@ -557,7 +557,7 @@ const ResumeForm: React.FC<ResumeFormProps> = ({ data, onUpdateData, onBack, onP
                     value={data.personalInfo.github}
                     onChange={(e) => updatePersonalInfo('github', e.target.value)}
                     className="w-full p-2 sm:p-3 border border-slate-300 bg-white rounded-md focus:ring-2 focus:ring-blue-600 focus:border-blue-600 transition-colors shadow-sm text-sm sm:text-base"
-                    placeholder="https://github.com/ShreyanshSingh"
+                    placeholder="https://github.com/arjunkumar"
                   />
                 </div>
               </div>
